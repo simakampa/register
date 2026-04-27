@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <link rel="stylesheet" href="style.css ">
+</head>
+<body>
+    <main>
+
+        <form action="#" method="post">
+            <fieldset>
+
+                <legend>personal details</legend>
+                <label for="name">full Name:</label>
+                <input type="text" id="name" required placeholder="levy simz"><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required placeholder="levy@gmail.com"><br>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" placeholder="123-456-7890"><br>
+                <label for="date">Date of Birth:</label>
+                <input type="date" id="date" required pattern="[0-9]{4}-[0-9]{2}-[0-9]{2}" ><br>
+                <label for="gender">Gender:</label>
+                <input type="radio" id="gender" value="male" name="gender" >
+                <label for="gender">Male</label>
+                <input type="radio" id="gender" value="female" name="gender">
+                <label for="gender">Female</label>
+                <input type="radio" id="gender" value="other" name="gender">
+                <label for="gender">Other</label><br>
+                <label for="Photo">profile Photo:</label>
+                <input type="file" id="Photo" accept="image/*"><br>
+
+            </fieldset>
+
+
+            <fieldset>
+
+                <legend>Academic details</legend>
+                <label for="sid">Student ID:</label>
+                <input type="text" id="sid" required placeholder="231254"><br>           
+                <label for="programme">Programme:</label>
+                <select name="programme" id="programme">
+                    <option value="cs">CS</option>
+                    <option value="it">IT</option>
+                    <option value="is">IS</option>
+                </select><br>
+                <label for="year">year of study:</label>
+                <input type="number" id="year" name="year"  min="1" max="5"><br>
+                <label for="specification">specification:</label><br>
+                <label for="specification"><input type="checkbox" id="specification" name="specification" value="web">WEB</label> 
+                <label for="specification"><input type="checkbox" id="specification" name="specification" value="Security">Security</label> 
+                <label for="specification"><input type="checkbox" id="specification" name="specification" value="ai">AI</label> 
+                <label for="specification"><input type="checkbox" id="specification" name="specification" value="networks">Networks</label>
+
+
+            </fieldset>
+            
+
+            <fieldset>
+                <legend>other details
+                </legend>
+
+                <label for="text">tell us about yourself:</label><br>
+                <textarea id="text" name="text" rows="4" cols="50">about</textarea><br>
+                <input type="submit" value="register">
+                <input type="reset" value="cancel">
+            </fieldset>
+
+
+        </form>
+
+
+
+    </main>
+</body>
+</html>
